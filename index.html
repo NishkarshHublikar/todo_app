@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Todo App with Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <header class="header">
+      <h1>TODO LIST</h1>
+      <button onclick="logout()">Logout</button>
+    </header>
+
+    <main class="main">
+
+      <div id="auth">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+
+        <div class="auth-actions">
+          <button onclick="signUp()">Sign Up</button>
+          <button onclick="signIn()">Login</button>
+        </div>
+      </div>
+
+      <div id="app" style="display:none;">
+
+        <div class="input-box">
+          <input type="text" id="taskInput" placeholder="Enter a task">
+          <button onclick="addTask()">Add</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+  <footer class="footer">
+        <p>&COPY; 2026 Todo App • Built with HTML, CSS, JS, Supabase and Hosted on Github by Nishkarsh</p>
+   </footer>
+
+</body>
+
+</html>
